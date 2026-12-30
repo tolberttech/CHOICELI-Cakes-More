@@ -2,7 +2,7 @@
 
 A plain HTML, CSS and JavaScript website. There is nothing to install or build.
 
-- `index.html`, `about.html`, `cakes.html`, `courses.html`, `gallery.html`, `contact.html`: the pages
+- `index.html`, `about.html`, `cakes.html`, `courses.html`, `gallery.html`, `testimonials.html`, `contact.html`: the pages
 - `404.html`: shown when someone follows a broken link
 - `styles.css`: colours and layout
 - `script.js`: menu, gallery filters, photo viewer and the WhatsApp form
