@@ -16,7 +16,7 @@ domain, update `og:image` in every page and `<base href>` in `404.html`.
 
 ## Common changes
 
-- **Phone / WhatsApp number:** replace `231778956979` in every `.html` file and `script.js`, and the displayed numbers too.
+- **Phone / WhatsApp number:** replace `231880443138` in every `.html` file and `script.js`, and the displayed numbers too.
 - **Menu:** the menu is repeated in each page, so change it in all of them.
 - **New class:** search `index.html`, `courses.html` and `contact.html` for `March 1` and `250.00`.
 - **New photo:** add it to `images/`, then copy one `<button class="shot">` line in `gallery.html`.

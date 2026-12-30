@@ -1,5 +1,5 @@
 {
-  const WHATSAPP = '231778956979';
+  const WHATSAPP = '231880443138';
   const $ = id => document.getElementById(id);
   const wa = text => `https://wa.me/${WHATSAPP}?text=${encodeURIComponent(text)}`;
 
