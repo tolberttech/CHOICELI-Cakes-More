@@ -147,3 +147,47 @@ dialog button{position:absolute;width:46px;height:46px;border:0;border-radius:50
 }
 @media(max-width:480px){.ticks{grid-template-columns:1fr}.perks li{font-size:16px}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+
+/* inner pages */
+nav a[aria-current]{background:var(--lilac);color:var(--plum);font-weight:700}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+section .go{margin-top:24px}.say .go{margin-top:0}
+.head{background:var(--plum);color:#fff;overflow:hidden}
+.head .wrap{display:grid;grid-template-columns:1.3fr 1fr;gap:24px;align-items:end;min-height:380px}
+.head .wrap>div:first-child{align-self:center;padding-block:44px}
+.head p{margin-top:18px;font-size:clamp(17px,1.5vw,20px);max-width:32em}
+.pic{position:relative;display:flex;justify-content:center;padding-top:28px}
+.pic::before{content:"";position:absolute;width:min(460px,110%);aspect-ratio:1;border-radius:50%;background:var(--gold);left:50%;bottom:-110px;transform:translateX(-50%)}
+.pic img{position:relative;height:350px;width:auto;max-width:100%;object-fit:contain;object-position:bottom}
+.few+.go,.few{margin-top:28px}
+.kind{padding-block:clamp(40px,5vw,72px);border-bottom:1px solid #e6d8ee}
+.kind .wrap{display:grid;grid-template-columns:1fr 1.7fr;gap:clamp(24px,4vw,56px);align-items:center}
+.kind h2{font-size:clamp(28px,3vw,38px)}.kind h2+p{margin-top:14px;font-size:18px}
+.kind .go,.go{align-items:center}
+.more{padding:12px;font-weight:700;color:var(--plum)}
+.trio{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.class .one,.faq .one{display:block;max-width:900px}
+.class .pair{grid-template-columns:1fr 1fr}
+.cta{background:var(--gold);color:var(--deep)}
+.cta .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:20px;padding-block:44px}
+.cta .go{margin:0}.dark{border:2px solid var(--deep);color:var(--deep)}
+.faq,.kitchen{padding-block:clamp(52px,7vw,96px)}
+details{border-bottom:1px solid #d9c7e3}.faq h2{margin-bottom:20px}
+summary{cursor:pointer;padding:17px 0;font-size:20px;font-weight:700}
+details p{padding-bottom:20px;max-width:60ch}
+.kitchen .wrap{display:grid;grid-template-columns:1fr 1fr;gap:clamp(28px,6vw,88px);align-items:center}
+.kitchen img{border-radius:24px;width:100%}.kitchen p{margin-top:16px;font-size:19px}
+.about h1{font-size:clamp(34px,4.4vw,54px)}.contact h1{font-size:clamp(34px,4.4vw,54px)}
+.contact h1+p{margin-top:16px;font-size:19px;max-width:28em}
+.foot{display:grid;grid-template-columns:auto auto;justify-content:start;column-gap:40px}
+.foot a,footer p a{display:inline-block;padding-block:8px;text-decoration:none}.foot a:hover,footer p a:hover{text-decoration:underline}
+footer .tag{margin-top:12px}
+@media(max-width:1000px){.few .shot:last-child{display:none}}
+@media(max-width:760px){
+  .head .wrap,.kind .wrap,.kitchen .wrap,.class .pair{grid-template-columns:minmax(0,1fr)}
+  .head .wrap{gap:0;min-height:0}.head .wrap>div:first-child{padding-block:36px 8px}
+  .pic img{height:270px}.pic::before{width:340px}
+}
+/* footer wave picks up the colour of the band above it */
+main:has(>.cta:last-child)+footer path:first-child{fill:var(--gold)}
+main:has(>.about:last-child)+footer path:first-child,main:has(>.head:last-child)+footer path:first-child{fill:var(--plum)}
