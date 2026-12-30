@@ -189,5 +189,5 @@ footer .tag{margin-top:12px}
   .pic img{height:270px}.pic::before{width:340px}
 }
 /* footer wave picks up the colour of the band above it */
-main:has(>.cta:last-child)+footer path:first-child{fill:var(--gold)}
+main:has(>.cta:last-child)+footer path:first-child{fill:var(--gold);stroke:var(--gold);stroke-width:3}
 main:has(>.about:last-child)+footer path:first-child,main:has(>.head:last-child)+footer path:first-child{fill:var(--plum)}
